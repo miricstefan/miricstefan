@@ -24,6 +24,8 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 ### Certifications & Training
 
+### TryHackMe
+
 - **TryHackMe – Pre Security Certificate (Legacy)**
   - Issued: November 2025
   - [View Certificate (PDF)](assets/certifications/Stefan%20Miric_TryHackMe_Pre%20Security%20Certificate%20(Legacy).pdf)
