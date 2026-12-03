@@ -1,3 +1,4 @@
+
 # Hi, I'm Stefan 👋
 
 ## Aspiring Cybersecurity Professional
@@ -22,7 +23,17 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Understanding network security fundamentals
 - Exploring security tools and techniques
 
-### Certifications & Training
+## Projects
+
+### Self-Hosted Server
+<sub>🚧 Under Development</sub>
+
+- Building and configuring a personal server.
+- Configuring storage and file systems.
+- Implementing security measures.
+- Documenting installation and configuration procedures.
+
+## Certifications & Training
 
 ### TryHackMe
 
