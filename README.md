@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Stefan 👋
 
-<!--
-**miricstefan/miricstefan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Cybersecurity Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about cybersecurity, information security, and understanding how systems can be protected against security threats.
+
+I'm continuously developing my technical skills through hands-on labs, practical exercises, and cybersecurity training.
+
+### Areas of Interest
+- Cybersecurity
+- Linux System Administration
+- Network Security
+- Vulnerability Assessment
+- Penetration Testing
+- Security Tools and Technologies
+
+### Current Learning
+- Hands-on cybersecurity training through TryHackMe
+- Linux commands and system administration
+- Understanding network security fundamentals
+- Exploring security tools and techniques
+
+### Certifications & Training
+
+- **TryHackMe – Legacy Certificate**
+  - [View Certificate (PDF)](assets/certifications/Stefan Miric_TryHackMe_Pre Security (Legacy).pdf)
+
+- **TryHackMe – Current Certificate**
+  - [View Certificate (PDF)](assets/certifications/Stefan Miric_TryHackMe_Pre Security.pdf)
+
+
+
