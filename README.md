@@ -25,10 +25,10 @@ I'm continuously developing my technical skills through hands-on labs, practical
 ### Certifications & Training
 
 - **TryHackMe – Legacy Certificate**
-  - [View Certificate (PDF)](assets/certifications/Stefan Miric_TryHackMe_Pre Security (Legacy).pdf)
+  - [View Certificate (PDF)](assets/certifications/Stefan Miric_TryHackMe_Pre Security Certificate (Legacy).pdf)
 
 - **TryHackMe – Current Certificate**
-  - [View Certificate (PDF)](assets/certifications/Stefan Miric_TryHackMe_Pre Security.pdf)
+  - [View Certificate (PDF)](assets/certifications/Stefan Miric_TryHackMe_Pre Security Certificate.pdf)
 
 
 
