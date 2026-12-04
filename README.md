@@ -1,4 +1,3 @@
-
 # Hi, I'm Stefan 👋
 
 ## Aspiring Cybersecurity Professional
@@ -7,26 +6,33 @@ Welcome to my GitHub portfolio!
 
 I'm passionate about cybersecurity, information security, and understanding how systems can be protected against security threats.
 
-I'm continuously developing my technical skills through hands-on labs, practical exercises, and cybersecurity training.
+I'm continuously developing my technical skills through hands-on labs, practical exercises, programming, and cybersecurity training.
 
 ### Areas of Interest
+
 - Cybersecurity
 - Linux System Administration
 - Network Security
 - Vulnerability Assessment
 - Penetration Testing
 - Security Tools and Technologies
+- Computer Programming
+- Object-Oriented Programming (OOP)
 
 ### Current Learning
+
 - Hands-on cybersecurity training through TryHackMe
 - Linux commands and system administration
 - Understanding network security fundamentals
 - Exploring security tools and techniques
+- Learning Java programming and Object-Oriented Programming (OOP)
+- Developing programming fundamentals and problem-solving skills
 
 ## Projects
 
 ### Self-Hosted Server
-<sub>🚧 Under Development</sub>
+
+🚧 Under Development
 
 - Building and configuring a personal server.
 - Configuring storage and file systems.
@@ -39,11 +45,7 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 - **TryHackMe – Pre Security Certificate (Legacy)**
   - Issued: November 2025
-  - [View Certificate (PDF)](assets/certifications/Stefan%20Miric_TryHackMe_Pre%20Security%20Certificate%20(Legacy).pdf)
-
+  - [View Certificate (PDF)](https://github.com/miricstefan/miricstefan/blob/main/assets/certifications/Stefan%20Miric_TryHackMe_Pre%20Security%20Certificate%20\(Legacy\).pdf)
 - **TryHackMe – Pre Security Certificate**
   - Issued: April 2026
-  - [View Certificate (PDF)](assets/certifications/Stefan%20Miric_TryHackMe_Pre%20Security%20Certificate.pdf)
-
-
-
+  - [View Certificate (PDF)](https://github.com/miricstefan/miricstefan/blob/main/assets/certifications/Stefan%20Miric_TryHackMe_Pre%20Security%20Certificate.pdf)
