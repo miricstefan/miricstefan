@@ -17,7 +17,6 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Penetration Testing
 - Security Tools and Technologies
 - Computer Programming
-- Object-Oriented Programming (OOP)
 
 ### Current Learning
 
@@ -25,7 +24,7 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Linux commands and system administration
 - Understanding network security fundamentals
 - Exploring security tools and techniques
-- Learning Java programming and Object-Oriented Programming (OOP)
+- Learning Java programming with a focus on Object-Oriented Programming (OOP)
 - Developing programming fundamentals and problem-solving skills
 
 ## Projects
