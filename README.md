@@ -24,8 +24,8 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Linux commands and system administration
 - Understanding network security fundamentals
 - Exploring security tools and techniques
-- Learning Java programming with a focus on Object-Oriented Programming (OOP)
-- Developing programming fundamentals and problem-solving skills
+- Studying Java programming with an emphasis on Object-Oriented Programming (OOP) principles
+- Building foundational knowledge of software development and programming concepts
 
 ## Projects
 
