@@ -38,6 +38,16 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Implementing security measures.
 - Documenting installation and configuration procedures.
 
+### CyberSec Assistant - Local AI Cybersecurity Assistant
+
+🚧 Under Development
+
+- Building a locally hosted AI cybersecurity assistant using Ollama and Qwen 3.5.
+- Developing a Python application to communicate with local AI models.
+- Implementing persistent conversation history using JSON.
+- Configuring local AI inference with Intel Arc B580 GPU acceleration.
+- Implementing Retrieval-Augmented Generation (RAG) using document embeddings.
+
 ## Certifications & Training
 
 ### TryHackMe
