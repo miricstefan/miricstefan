@@ -50,6 +50,10 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 ## Certifications & Training
 
+### CompTIA
+
+- **CompTIA A+** — In Progress
+
 ### TryHackMe
 
 - **TryHackMe – Pre Security Certificate (Legacy)**
