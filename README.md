@@ -24,7 +24,7 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Information Security
 - Ethical Hacking
 - Cybercrime & Digital Forensics
-- Software Development (Python & Java OOP)
+- Software Development (Java OOP & Python)
 - Raspberry Pi & Single-Board Computing
 - Custom PC Building
 
