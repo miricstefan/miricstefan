@@ -14,7 +14,7 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 ### Education
 
-- **Bachelor's Degree in Social Sciences**
+- **Bachelor's Degree in Social Sciences** - University of Ottawa (2017) 
   - Extensive academic coursework in Criminology. 
 
 ### Areas of Interest
