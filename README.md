@@ -19,14 +19,16 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 ### Areas of Interest
 
+### Areas of Interest
+
 - Linux System Administration
-- Network Infrastructure  
+- Network Infrastructure
 - Information Security
 - Ethical Hacking
-- Cybercrime & Digital Forensics 
-- Custom PC Building
+- Cybercrime & Digital Forensics
+- Software Development (Python & Java OOP)
 - Raspberry Pi & Single-Board Computing
-- Software Development (Python & Java OOP) 
+- Custom PC Building
 
 ### Current Learning
 
