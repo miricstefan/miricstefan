@@ -22,7 +22,8 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Linux System Administration
 - Network Infrastructure  
 - Information Security
-- Ethical Hacking 
+- Ethical Hacking
+- Cybercrime & Digital Forensics 
 - Custom PC Building
 - Raspberry Pi & Single-Board Computing
 - Software Development (Python & Java OOP) 
