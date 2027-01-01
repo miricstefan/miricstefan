@@ -31,11 +31,10 @@ I'm continuously developing my technical skills through hands-on labs, practical
 ### Current Learning
 
 - Hands-on cybersecurity training through TryHackMe
-- Linux commands and system administration
-- Understanding network security fundamentals
-- Exploring security tools and techniques
-- Studying Java programming with an emphasis on Object-Oriented Programming (OOP) principles
-- Building foundational knowledge of software development and programming concepts
+- Linux command-line proficiency and system administration
+- Network security fundamentals
+- Exploring cybersecurity tools and methodologies  
+- Developing programming skills in Java and Python, with a focus on software development principles
 
 ## Projects
 
