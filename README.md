@@ -34,7 +34,7 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Linux command-line proficiency and system administration
 - Network security fundamentals
 - Exploring cybersecurity tools and methodologies  
-- Developing programming skills in Java and Python, with a focus on software development principles
+- Building practical experience in Java and Python programming
 
 ## Projects
 
