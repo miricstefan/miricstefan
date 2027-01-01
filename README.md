@@ -33,7 +33,6 @@ I'm continuously developing my technical skills through hands-on labs, practical
 - Hands-on cybersecurity training through TryHackMe
 - Linux command-line proficiency and system administration
 - Network security fundamentals
-- Exploring cybersecurity tools and methodologies  
 - Building practical experience in Java and Python programming
 
 ## Projects
