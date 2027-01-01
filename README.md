@@ -12,6 +12,11 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 - **TryHackMe:** [SM90](https://tryhackme.com/p/SM90)
 
+### Education
+
+- **Bachelor's Degree in Social Sciences**
+  - Extensive academic coursework in Criminology. 
+
 ### Areas of Interest
 
 - Linux System Administration
