@@ -14,13 +14,14 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 ### Areas of Interest
 
-- Cybersecurity
 - Linux System Administration
-- Network Security
+- Computer Networking 
 - Vulnerability Assessment
 - Penetration Testing
-- Security Tools and Technologies
-- Computer Programming
+- Information Security 
+- Custom PC Building
+- Raspberry Pi & Single-Board Computing
+- Software Development (Python) 
 
 ### Current Learning
 
