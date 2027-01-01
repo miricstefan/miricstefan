@@ -19,8 +19,6 @@ I'm continuously developing my technical skills through hands-on labs, practical
 
 ### Areas of Interest
 
-### Areas of Interest
-
 - Linux System Administration
 - Network Infrastructure
 - Information Security
