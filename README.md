@@ -8,6 +8,10 @@ I'm passionate about cybersecurity, information security, and understanding how 
 
 I'm continuously developing my technical skills through hands-on labs, practical exercises, programming, and cybersecurity training.
 
+### Cybersecurity Profiles
+
+- **TryHackMe:** [SM90](https://tryhackme.com/p/SM90)
+
 ### Areas of Interest
 
 - Cybersecurity
